@@ -11,3 +11,5 @@ chmod +x sysreport.sh
 ./sysreport.sh <output_file>
 
 Hỗ trợ chạy báo cáo định kỳ qua cron.
+
+Hỗ trợ xuất báo cáo định kỳ qua cron.
