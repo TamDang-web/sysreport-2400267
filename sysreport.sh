@@ -29,7 +29,7 @@ collect_system_info() {
         ps -e --no-headers | wc -l
         echo ""
         echo "--- Top 5 tiến trình chiếm nhiều bộ nhớ nhất ---"
-        ps aux | head -n 2
+        ps aux --sort=-%mem | head -n 6
         echo ""
         echo "--- Danh sách người dùng có UID >= 1000 ---"
         awk -F: '$3 >= 1000 {print $1 " (UID=" $3 ", Home=" $6 ")"}' /etc/passwd
