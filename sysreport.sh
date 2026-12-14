@@ -57,3 +57,16 @@ if [ "$USED_PCT" -gt 80 ]; then
 else
     echo "Ổ đĩa ổn định (${USED_PCT}%)"
 fi
+
+collect_network_info() {
+    {
+        echo ""
+        echo "--- Địa chỉ IP các card mạng (ip -br addr) ---"
+        ip -br addr
+        echo ""
+        echo "--- Các cổng đang lắng nghe (ss -tuln) ---"
+        ss -tuln
+    } >> "$OUTPUT_FILE"
+}
+
+collect_network_info
