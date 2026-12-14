@@ -1,4 +1,4 @@
-# Sysreport
+# Sysreport - Báo cáo tài nguyên máy chủ Linux
 
 Công cụ dòng lệnh Bash thu thập nhanh thông tin hệ thống, bộ nhớ, ổ đĩa, tiến trình và người dùng UID >= 1000.
 
