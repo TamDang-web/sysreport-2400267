@@ -9,3 +9,5 @@ chmod +x sysreport.sh
 ## Cách sử dụng
 
 ./sysreport.sh <output_file>
+
+Hỗ trợ chạy báo cáo định kỳ qua cron.
